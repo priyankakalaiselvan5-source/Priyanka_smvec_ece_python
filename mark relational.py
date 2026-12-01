@@ -1,0 +1,6 @@
+m=int(input("enter the mark:"))
+p=int(input("enter the pass mark"))
+print("PASSED:",m>=45)
+print("distinction:",m>=75)
+print("first class:",m>=90)
+print("failed:",m<p)
